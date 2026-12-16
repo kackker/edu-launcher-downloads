@@ -1,12 +1,31 @@
-# EduLauncher Downloads
+# EduLauncher
 
-This public repository is for official EduLauncher binary downloads only. The source code is kept
-in a private repository and is not published here.
+> ช่องทางดาวน์โหลดอย่างเป็นทางการของ EduLauncher สำหรับ Windows
 
-There is no verified release yet. Download links will appear in
-[Releases](https://github.com/kackker/edu-launcher-downloads/releases) after the
-desktop and web builds pass the Thai and Sarabun acceptance checks.
+| รายการ | สถานะ |
+|---|---|
+| ระบบปฏิบัติการ | Windows |
+| ตัวติดตั้ง | MSI |
+| รุ่นล่าสุด | ยังไม่มีรุ่นที่เผยแพร่ |
 
-Each release must include the notices and license texts required for its bundled code, fonts and
-artwork, along with checksums for the published files. This repository will not contain source
-archives.
+## ดาวน์โหลด
+
+[เปิดหน้า Releases ของ EduLauncher](https://github.com/kackker/edu-launcher-downloads/releases)
+
+ขณะนี้ยังไม่มี Release หรือไฟล์ MSI ที่ผ่านการตรวจสอบให้ดาวน์โหลด เมื่อมีรุ่นเผยแพร่ ให้เลือก Release รุ่นล่าสุดที่ระบุเป็น Stable และอ่านบันทึกการเปลี่ยนแปลงก่อนติดตั้ง
+
+## ติดตั้งอย่างปลอดภัย
+
+1. ดาวน์โหลดไฟล์ MSI จากหน้า Releases ของรีโพนี้เท่านั้น
+2. ตรวจค่า SHA-256 กับค่าที่ระบุไว้ใน Release
+3. เปิดไฟล์ติดตั้งและทำตามขั้นตอนบนหน้าจอ
+
+อย่าใช้ไฟล์ ZIP/TAR ที่ GitHub สร้างจากซอร์สโค้ดแทนตัวติดตั้ง
+
+## อัปเดตในแอป
+
+การตรวจอัปเดตของ EduLauncher เอง และการตรวจ/ติดตั้งอัปเดตสำหรับโปรแกรม Edu อื่นที่ติดตั้งผ่าน Launcher อยู่ระหว่างพัฒนา
+
+## ความโปร่งใสของไฟล์เผยแพร่
+
+แต่ละ Release ควรระบุเวอร์ชัน วันที่เผยแพร่ บันทึกการเปลี่ยนแปลง และ SHA-256 พร้อมแนบลายเซ็นดิจิทัลเมื่อมี รวมทั้ง LICENSE, NOTICE และ ATTRIBUTION ที่จำเป็น รีโพนี้เผยแพร่ไฟล์ไบนารีและตัวติดตั้งเท่านั้น ซอร์สโค้ดดูแลแยกต่างหาก
